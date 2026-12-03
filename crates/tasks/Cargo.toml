@@ -1,0 +1,11 @@
+[package]
+name = "tasks"
+version = "0.1.0"
+description = "Журнал задач: задачи, запуски агентов, решения, вопросы, грабли"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde.workspace = true

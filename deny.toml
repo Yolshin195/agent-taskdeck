@@ -1,0 +1,12 @@
+# cargo deny: уязвимости, запрещённые/дублирующиеся крейты, источники только crates.io
+[advisories]
+version = 2
+yanked = "deny"
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"

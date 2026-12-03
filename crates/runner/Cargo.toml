@@ -1,0 +1,10 @@
+[package]
+name = "runner"
+version = "0.1.0"
+description = "Запуск claude -p, разбор stream-json, session_id и --resume (этап 2)"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]

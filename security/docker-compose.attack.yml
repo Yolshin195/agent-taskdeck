@@ -1,0 +1,25 @@
+# Контейнер-«атакующий» для тестового стенда.
+# Подключается к сети твоего стенда (mcp + rauthy + reverse proxy) и прогоняет проверку.
+# Запуск: docker compose -f docker-compose.attack.yml run --rm attacker
+services:
+  attacker:
+    image: python:3.12-slim
+    working_dir: /work
+    volumes:
+      - ./mcp_attack_check.py:/work/mcp_attack_check.py:ro
+      - ./config.json:/work/config.json:ro
+      - ./reports:/work/reports
+    environment:
+      - MCP_VALID_TOKEN          # передаётся из твоего окружения, в файлы не пишется
+      - MCP_OTHER_USER_TOKEN
+      - MCP_OTHER_AUD_TOKEN
+      - MCP_EXPIRED_TOKEN
+    command: ["python3", "-I", "mcp_attack_check.py", "--config", "config.json", "--report", "reports/report.json"]
+    networks: [stand]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+networks:
+  stand:
+    external: true
+    name: mcp-stand_default   # имя сети твоего стенда: docker network ls

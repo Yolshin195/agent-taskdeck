@@ -1,0 +1,10 @@
+[
+  {
+    "description": "Проверка связи с сервером agent-taskdeck. Возвращает pong и время сервера (UTC, секунды Unix).",
+    "inputSchema": {
+      "properties": {},
+      "type": "object"
+    },
+    "name": "ping"
+  }
+]

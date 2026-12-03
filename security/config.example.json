@@ -1,0 +1,23 @@
+{
+  "mcp_url": "https://mcp.example.com/mcp",
+  "issuer": "https://auth.example.com/auth/v1",
+  "profile": "internal",
+  "expect_ip_allowlist": true,
+  "insecure_tls": false,
+
+  "known_client_id": "",
+  "known_redirect_uri": "https://claude.ai/api/mcp/auth_callback",
+  "active_dcr": false,
+
+  "interactive_client_id": "",
+  "interactive_redirect_uri": "http://127.0.0.1:8765/callback",
+  "interactive_second_user": false,
+  "interactive_pkce_check": false,
+
+  "probe_tool": "ping",
+  "closed_ports": [21, 22, 23, 25, 2375, 2376, 3000, 5432, 6379, 8000, 8080, 8443, 9000, 9090, 27017],
+  "admin_paths": ["/auth/v1/admin", "/auth/v1/docs/", "/auth/v1/swagger-ui/"],
+  "rate_limit_burst": 150,
+  "token_burst": 40,
+  "dcr_burst": 30
+}

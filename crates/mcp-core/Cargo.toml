@@ -1,0 +1,33 @@
+[package]
+name = "mcp-core"
+version = "0.1.0"
+description = "Безопасное ядро удалённого MCP-сервера: OAuth 2.1 resource server, JWKS, allowlist пользователей, Host/Origin, лимиты"
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+rmcp.workspace = true
+axum.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+jsonwebtoken.workspace = true
+reqwest.workspace = true
+thiserror.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+url.workspace = true
+tower-http = { version = "0.6", features = ["timeout", "limit"] }
+
+[dev-dependencies]
+tower = { version = "0.5", features = ["util"] }
+serde_json = "1"
+hmac = "0.12"
+sha2 = "0.10"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+http-body-util = "0.1"
+base64 = "0.22"
+ed25519-dalek = "2"

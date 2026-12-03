@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+# секреты и локальные настройки — никогда не коммитим
+.env
+.env.*
+!.env.example
+security/config.json
+security/reports/
+security/e2e-report.json
+*.pem
+*.key
+*.tok
+__pycache__/
