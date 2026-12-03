@@ -52,7 +52,7 @@ cargo run -p taskdeck-server
 ## Проверка защиты
 
 ```bash
-cargo test --workspace     # 18 тестов атак на ядро + снапшот инструментов
+cargo test --workspace     # 19 тестов атак на ядро + снапшот инструментов
 ./security/e2e.sh          # скрипт атак против собранного сервера
 ```
 
