@@ -20,14 +20,14 @@ thiserror.workspace = true
 anyhow.workspace = true
 tracing.workspace = true
 url.workspace = true
-tower-http = { version = "0.6", features = ["timeout", "limit"] }
+tower-http = { version = "0.7", features = ["timeout", "limit"] }
 
 [dev-dependencies]
 tower = { version = "0.5", features = ["util"] }
 serde_json = "1"
-hmac = "0.12"
-sha2 = "0.10"
+hmac = "0.13"
+sha2 = "0.11"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 http-body-util = "0.1"
-base64 = "0.22"
+base64 = "0.23"
 ed25519-dalek = "3"
